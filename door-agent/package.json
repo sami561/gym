@@ -24,7 +24,7 @@
   "devDependencies": {
     "@types/node": "20.19.43",
     "socket.io": "4.8.4",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "5.9.3"
   }
 }
